@@ -1,2 +1,4 @@
 nome do jogo: nooite eterna;
 1.roteiro
+2.arte conceitual
+3.pesquisa histórica
