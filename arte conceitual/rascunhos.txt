@@ -1,0 +1,3 @@
+inimigos
+coletáveis
+power-ups
